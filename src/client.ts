@@ -85,7 +85,7 @@ async function request<T>(
   try {
     res = await fetch(url, { ...options, headers });
   } catch (err) {
-    throw new Error(`Network error reaching ${baseUrl}: ${String(err)}`);
+    throw new Error(`Network error reaching ${baseUrl}: ${String(err)}`, { cause: err });
   }
 
   if (!res.ok) {

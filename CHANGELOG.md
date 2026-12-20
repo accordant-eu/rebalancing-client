@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- `npm run lint` works again under ESLint 10: added a flat config (`eslint.config.js`, `@eslint/js` + `typescript-eslint` recommended); lint now also covers `tests/` and runs in CI
+- Network errors from the API client keep the original error as `cause`
+
 ## 0.1.1 — 2026-06-20
 
 ### Fixed
