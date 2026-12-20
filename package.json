@@ -21,18 +21,23 @@
     "ora": "^10.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^5.4.0",
     "prettier": "^3.10.3",
     "eslint": "^10.16.0",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "jest": "^30.5.2",
     "@types/jest": "^30.0.0",
     "ts-jest": "^29.4.15"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.1",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.10"
   }
 }
